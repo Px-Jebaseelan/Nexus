@@ -1,0 +1,118 @@
+.psidebar-container {
+  margin-top: var(--space-6);
+  padding: 0 var(--space-3);
+}
+
+.psidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+}
+
+.psidebar-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.psidebar-link-btn {
+  width: 20px;
+  height: 20px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-micro);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+.psidebar-link-btn:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.psidebar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 var(--space-3);
+}
+
+.psidebar-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-micro);
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+.psidebar-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.psidebar-chevron {
+  color: var(--text-muted);
+  transition: transform var(--transition-micro);
+}
+.psidebar-chevron--expanded {
+  transform: rotate(90deg);
+}
+
+.psidebar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #3b82f6;
+  flex-shrink: 0;
+}
+
+.psidebar-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+  font-size: 14px;
+}
+
+.psidebar-sublist {
+  margin-left: 20px;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.psidebar-subitem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-micro);
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+.psidebar-subitem:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+.psidebar-subitem--active {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #60a5fa;
+}
+.psidebar-subitem--active:hover {
+  background-color: rgba(59, 130, 246, 0.15);
+}

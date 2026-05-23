@@ -1,0 +1,122 @@
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-field-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 48px;
+  padding: 0 16px;
+}
+
+.input-field-wrapper:hover {
+  border-color: var(--color-border-strong);
+}
+
+.input-group--focused .input-field-wrapper {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.input-field-control {
+  flex: 1;
+  border: none;
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  padding-top: 18px;
+  padding-bottom: 6px;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  font-family: inherit;
+  outline: none;
+}
+
+.input-field-control::placeholder {
+  transition: opacity var(--transition-base);
+}
+
+/* Specific fix for browser-native date placeholders/UI overlap */
+.input-group--date .input-field-control {
+  color: var(--color-text-primary);
+}
+
+/* Hide internal date format UI when not focused and having no value */
+.input-group--date:not(.input-group--focused):not(.input-group--has-value) .input-field-control::-webkit-datetime-edit {
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+/* Hide browser date picker indicator when inactive for a cleaner look when we have a custom icon */
+.input-group--date:not(.input-group--focused):not(.input-group--has-value) .input-field-control::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.input-group--date.input-group--focused .input-field-control::-webkit-datetime-edit,
+.input-group--date.input-group--has-value .input-field-control::-webkit-datetime-edit,
+.input-group--date.input-group--focused .input-field-control::-webkit-calendar-picker-indicator,
+.input-group--date.input-group--has-value .input-field-control::-webkit-calendar-picker-indicator {
+  opacity: 1;
+}
+
+/* Force standard dark mode native inversion rendering so the icon is white */
+html.dark .input-field-control::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(0.8);
+}
+
+.input-field-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #9CA3AF;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: all 0.3s ease;
+}
+
+.input-group--focused .input-field-label {
+  color: #EA580C;
+}
+
+/* Removed Floating Label Logic */
+
+.input-field-control {
+  flex: 1;
+  border: none;
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  padding: 12px 0; /* Vertical padding fixed */
+  font-size: 14px;
+  line-height: normal; /* Ensure proper centering */
+  color: var(--color-text-primary);
+  font-family: inherit;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Icon Support */
+.input-field-icon {
+  margin-right: 12px;
+  color: #9CA3AF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Adjustments for icons (removed since label is now outside) */
+.input-group--has-icon .input-field-control {
+  padding-left: 0;
+}

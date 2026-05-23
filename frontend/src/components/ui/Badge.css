@@ -1,0 +1,71 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+/* Sizes */
+.badge--sm {
+  height: 18px;
+  padding: 0 8px;
+  font-size: 10px;
+}
+.badge--md {
+  height: 22px;
+  padding: 0 10px;
+  font-size: 11px;
+}
+
+/* Variants */
+.badge--status, .badge--priority {
+  text-transform: uppercase;
+}
+
+.badge--label {
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.badge--count {
+  padding: 0 6px;
+  min-width: 20px;
+  background-color: var(--color-surface-3);
+  color: var(--color-text-primary);
+}
+
+/* Colors */
+.badge-color--success { background-color: var(--color-success-light); color: var(--color-success); }
+.badge-color--warning { background-color: var(--color-warning-light); color: var(--color-warning); }
+.badge-color--danger { background-color: var(--color-danger-light); color: var(--color-danger); }
+.badge-color--info { background-color: var(--color-info-light); color: var(--color-info); }
+.badge-color--primary { background-color: var(--color-primary-light); color: var(--color-primary); }
+.badge-color--purple { background-color: var(--color-purple-light); color: var(--color-purple); }
+
+.badge-color--todo { background-color: var(--color-surface-2); color: var(--color-text-muted); border: 1px solid var(--color-border); }
+.badge-color--inprogress { background-color: var(--color-info-light); color: var(--color-info); }
+.badge-color--inreview { background-color: var(--color-purple-light); color: var(--color-purple); }
+.badge-color--done { background-color: var(--color-success-light); color: var(--color-success); }
+
+/* Priority specific logic */
+.badge-color--critical { 
+  background-color: var(--color-danger-light); 
+  color: var(--color-danger);
+  animation: badge-pulse 2s infinite;
+}
+.badge-color--high { background-color: var(--color-primary-light); color: var(--color-primary); }
+.badge-color--medium { background-color: var(--color-warning-light); color: var(--color-warning); }
+.badge-color--low { background-color: var(--color-info-light); color: var(--color-info); }
+
+@keyframes badge-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4); }
+  70% { box-shadow: 0 0 0 6px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+}

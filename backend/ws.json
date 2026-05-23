@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "69ca35867dd409bad046c2c1",
+    "name": "Merdian",
+    "slug": "merdian-mncxm20t",
+    "description": "",
+    "logo": null,
+    "owner": "69ca356e7dd409bad046c2ac",
+    "members": [
+      {
+        "user": "69ca356e7dd409bad046c2ac",
+        "role": "owner",
+        "_id": "69ca35867dd409bad046c2c2",
+        "joinedAt": "2026-03-30T08:34:14.335Z"
+      },
+      {
+        "user": "69caa62ccfa38e4c085e7fe0",
+        "role": "member",
+        "_id": "69caa62ccfa38e4c085e7fe3",
+        "joinedAt": "2026-03-30T16:34:52.815Z"
+      },
+      {
+        "user": "69d201c9b9e24cc557be9f3a",
+        "role": "member",
+        "_id": "69d201c9b9e24cc557be9f3d",
+        "joinedAt": "2026-04-05T06:31:37.814Z"
+      }
+    ],
+    "projects": [
+      "69ce5369986a56cd077ccf24"
+    ],
+    "createdAt": "2026-03-30T08:34:14.337Z",
+    "updatedAt": "2026-04-05T06:31:37.809Z",
+    "__v": 0
+  },
+  {
+    "_id": "69cb4fc599a242753ba4c23a",
+    "name": "Phoenix",
+    "slug": "phoenix-mne4mqso",
+    "description": "",
+    "logo": null,
+    "owner": "69cab3967b89bdccc0f49fba",
+    "members": [
+      {
+        "user": "69cab3967b89bdccc0f49fba",
+        "role": "owner",
+        "_id": "69cb4fc599a242753ba4c23b",
+        "joinedAt": "2026-03-31T04:38:29.934Z"
+      }
+    ],
+    "projects": [
+      "69d1f4781bbcf1d52d28dd57",
+      "69d1f4a01bbcf1d52d28dd90",
+      "69d1f95c1bbcf1d52d28deb4"
+    ],
+    "createdAt": "2026-03-31T04:38:29.939Z",
+    "updatedAt": "2026-04-05T05:55:40.335Z",
+    "__v": 0
+  },
+  {
+    "_id": "69ce4aa1b21a0a795f573f5b",
+    "name": "Lablink",
+    "slug": "lablink-mnhcwilt",
+    "description": "Anonymous Messaging Platform\n",
+    "logo": null,
+    "owner": "69ca356e7dd409bad046c2ac",
+    "members": [
+      {
+        "user": "69ca356e7dd409bad046c2ac",
+        "role": "owner",
+        "_id": "69ce4aa1b21a0a795f573f5c",
+        "joinedAt": "2026-04-02T10:53:21.330Z"
+      }
+    ],
+    "projects": [],
+    "createdAt": "2026-04-02T10:53:21.331Z",
+    "updatedAt": "2026-04-02T10:53:21.331Z",
+    "__v": 0
+  }
+]

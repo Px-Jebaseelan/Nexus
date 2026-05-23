@@ -1,0 +1,117 @@
+.tsummary-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.tsummary-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: all var(--transition-micro);
+}
+.tsummary-card:hover { border-color: rgba(255, 255, 255, 0.1); }
+
+.tsummary-header {
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-3) var(--space-4);
+}
+
+.tsummary-header-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.tsummary-icon-wrap {
+  padding: var(--space-2);
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+}
+
+.tsummary-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.tsummary-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.tsummary-count {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+}
+.tsummary-count--emerald { background-color: rgba(16, 185, 129, 0.1); color: #34d399; }
+.tsummary-count--red { background-color: rgba(239, 68, 68, 0.1); color: #f87171; }
+.tsummary-count--blue { background-color: rgba(59, 130, 246, 0.1); color: #60a5fa; }
+
+.tsummary-body {
+  padding: var(--space-4);
+}
+
+.tsummary-empty {
+  font-size: 14px;
+  color: var(--text-muted);
+  text-align: center;
+  padding: var(--space-4) 0;
+}
+
+.tsummary-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.tsummary-item {
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background-color: rgba(255, 255, 255, 0.02);
+  transition: background-color var(--transition-micro);
+  cursor: pointer;
+}
+.tsummary-item:hover { background-color: rgba(255, 255, 255, 0.05); }
+
+.tsummary-item-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tsummary-item-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+  margin-top: 4px;
+}
+
+.tsummary-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: var(--space-2);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-micro);
+}
+.tsummary-more:hover { color: #fff; }
+
+.tsummary-more-icon {
+  margin-left: var(--space-2);
+}

@@ -1,0 +1,228 @@
+.psettings-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+@media (min-width: 1024px) {
+  .psettings-wrapper { grid-template-columns: repeat(2, 1fr); }
+}
+
+.psettings-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.psettings-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+}
+
+.psettings-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.psettings-group {
+  display: flex;
+  flex-direction: column;
+}
+.psettings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+.psettings-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.psettings-input {
+  width: 100%;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  padding: 10px 16px;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: all var(--transition-micro);
+  font-family: inherit;
+}
+.psettings-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+.psettings-textarea {
+  min-height: 112px;
+  resize: none;
+}
+
+.psettings-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 32px;
+}
+
+.psettings-input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+html.dark .psettings-input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  opacity: 0.6;
+}
+html.dark .psettings-input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+.psettings-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.psettings-progress-val {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.psettings-range {
+  width: 100%;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.psettings-btn-wrap {
+  padding-top: var(--space-2);
+}
+
+/* Team section */
+.psettings-team-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.psettings-team-sub {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.psettings-add-btn {
+  padding: 10px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-2);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-micro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.psettings-add-btn:hover {
+  background-color: var(--color-surface-3);
+  color: var(--color-text-primary);
+}
+
+.psettings-member-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+}
+.psettings-member-list::-webkit-scrollbar {
+  width: 4px;
+}
+.psettings-member-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.psettings-member-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.psettings-member {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) 14px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-2);
+  font-size: 14px;
+}
+
+.psettings-member-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.psettings-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), #f59e0b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.psettings-mname {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.psettings-lead-badge {
+  padding: 4px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: var(--radius-md);
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #60a5fa;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.psettings-empty {
+  text-align: center;
+  padding: var(--space-8) 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.psettings-label--no-margin {
+  margin: 0 !important;
+}
+
+.psettings-title--no-margin {
+  margin-bottom: 0 !important;
+}
+
+.psettings-save-btn {
+  width: 100% !important;
+  justify-content: center !important;
+}

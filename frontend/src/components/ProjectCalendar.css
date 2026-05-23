@@ -1,0 +1,299 @@
+.pcal-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+@media (min-width: 1024px) {
+  .pcal-wrapper { grid-template-columns: 2fr 1fr; }
+}
+
+.pcal-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.pcal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+}
+
+.pcal-title {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+@media (min-width: 640px) { .pcal-title { display: flex; } }
+
+.pcal-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-surface-3);
+  border: 1px solid var(--color-border);
+  border-radius: 9999px;
+  padding: 4px;
+  flex: 1;
+  max-width: 200px;
+  margin-left: auto;
+}
+
+.pcal-nav-btn {
+  padding: 6px;
+  border-radius: 50%;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: all var(--transition-micro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pcal-nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-text-primary);
+}
+
+.pcal-month-display {
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pcal-days-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-3);
+}
+
+.pcal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-2);
+}
+
+.pcal-day {
+  height: 64px;
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: all var(--transition-micro);
+  position: relative;
+  background-color: var(--color-surface-2);
+  border: 1px solid transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+.pcal-day:hover {
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+.pcal-day--selected {
+  background-color: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.4);
+  color: var(--color-text-primary);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+.pcal-day--has-overdue {
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.pcal-dots {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+.pcal-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #60a5fa;
+}
+.pcal-dot--overdue { background-color: #f87171; }
+.pcal-dot--other { background-color: #6b7280; }
+
+.pcal-selected-sect {
+  margin-top: var(--space-6);
+}
+.pcal-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pcal-item {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-surface-3);
+  border-left-width: 4px;
+  border-left-style: solid;
+  border-radius: var(--radius-xl);
+  padding: var(--space-4);
+  transition: all var(--transition-micro);
+}
+.pcal-item--priority-low { border-left-color: #6b7280; }
+.pcal-item--priority-medium { border-left-color: #3b82f6; }
+.pcal-item--priority-high { border-left-color: #f26b24; }
+.pcal-item:hover {
+  background-color: var(--color-surface-2);
+}
+
+.pcal-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+}
+.pcal-item-title {
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.pcal-badge {
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: 12px;
+  flex-shrink: 0;
+  border: 1px solid currentColor;
+}
+.pcal-badge--bug { background-color: rgba(239, 68, 68, 0.1); color: #f87171; border-color: rgba(239, 68, 68, 0.3); }
+.pcal-badge--feature { background-color: rgba(59, 130, 246, 0.1); color: #60a5fa; border-color: rgba(59, 130, 246, 0.3); }
+.pcal-badge--task { background-color: rgba(16, 185, 129, 0.1); color: #34d399; border-color: rgba(16, 185, 129, 0.3); }
+.pcal-badge--improvement { background-color: rgba(168, 85, 247, 0.1); color: #c084fc; border-color: rgba(168, 85, 247, 0.3); }
+.pcal-badge--other { background-color: rgba(245, 158, 11, 0.1); color: #fbbf24; border-color: rgba(245, 158, 11, 0.3); }
+
+.pcal-item-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.pcal-assignee {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text-secondary);
+}
+
+/* Sidebar Specifics */
+.pcal-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.pcal-side-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.pcal-empty-msg {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  text-align: center;
+  padding: var(--space-4) 0;
+}
+
+.pcal-mini-item {
+  background-color: var(--color-surface-3);
+  border: 1px solid var(--color-surface-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-micro);
+}
+.pcal-mini-item:hover {
+  background-color: var(--color-surface-3);
+}
+.pcal-mini-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: 14px;
+}
+.pcal-mini-title {
+  color: var(--color-text-primary);
+  line-height: 1.3;
+}
+.pcal-mini-date {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Overdue specific overlay box */
+.pcal-overdue-box {
+  background-color: rgba(225, 29, 72, 0.05);
+  border: 1px solid rgba(225, 29, 72, 0.2);
+  border-left: 4px solid #ef4444;
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.1);
+}
+.pcal-overdue-header {
+  color: #f87171;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+.pcal-overdue-item {
+  background-color: rgba(225, 29, 72, 0.08);
+  border: 1px solid rgba(225, 29, 72, 0.15);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-micro);
+}
+.pcal-overdue-item:hover {
+  background-color: rgba(225, 29, 72, 0.12);
+}
+.pcal-overdue-title {
+  color: var(--color-text-primary);
+  font-size: 14px;
+  line-height: 1.3;
+}
+.pcal-overdue-date {
+  font-size: 12px;
+  font-weight: 500;
+  color: #f87171;
+}
+.pcal-overdue-more {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(248, 113, 113, 0.7);
+  text-align: center;
+  padding-top: var(--space-2);
+}
+
+.pcal-title--spacing {
+  margin-bottom: var(--space-4) !important;
+}

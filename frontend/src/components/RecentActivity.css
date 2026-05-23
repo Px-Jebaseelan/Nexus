@@ -1,0 +1,131 @@
+.activity-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-icon {
+  color: var(--color-primary);
+}
+
+.activity-card-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* ── Activity List ── */
+.activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-surface-3);
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.activity-row:last-child {
+  border-bottom: none;
+}
+
+.activity-row:hover {
+  transform: translateX(8px);
+}
+
+.activity-row-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.activity-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.actor-name {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.entity-name {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.project-link {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.activity-timestamp {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.status--todo { background-color: var(--color-text-muted); }
+.status--in_progress { background-color: var(--color-info); }
+.status--in_review { background-color: var(--color-purple); }
+.status--done { background-color: var(--color-success); }
+
+/* ── Footer ── */
+.view-all-activity {
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px;
+  background-color: var(--color-surface-2);
+  border-radius: var(--radius-lg);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.view-all-activity:hover {
+  background-color: var(--color-surface-3);
+  color: var(--color-text-primary);
+}
+
+.activity-empty {
+  padding: 64px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+}

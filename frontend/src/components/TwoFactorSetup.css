@@ -1,0 +1,187 @@
+.two-factor-setup-modal {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.two-factor-setup-modal__qr-container {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgb(249 250 251);
+    border-radius: 0.5rem;
+}
+
+.dark .two-factor-setup-modal__qr-container {
+    background-color: rgb(55 65 81 / 0.5);
+}
+
+.two-factor-setup-modal__qr-image {
+    width: 12rem;
+    height: 12rem;
+}
+
+.two-factor-setup-modal__code-input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    text-align: center;
+    letter-spacing: 0.1em;
+    border: 1px solid rgb(209 213 219);
+    border-radius: 0.5rem;
+    background-color: white;
+    color: rgb(17 24 39);
+    transition: all 0.2s;
+}
+
+.dark .two-factor-setup-modal__code-input {
+    border-color: rgb(75 85 99);
+    background-color: rgb(31 41 55);
+    color: white;
+}
+
+.two-factor-setup-modal__code-input:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: rgb(59 130 246);
+}
+
+.two-factor-setup-modal__backup-codes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    max-height: 12rem;
+    overflow-y: auto;
+}
+
+.two-factor-setup-modal__backup-code {
+    padding: 0.5rem 0.75rem;
+    background-color: white;
+    border: 1px solid rgb(229 231 235);
+    border-radius: 0.25rem;
+    font-family: monospace;
+    font-size: 0.875rem;
+    text-align: center;
+    color: rgb(17 24 39);
+}
+
+.dark .two-factor-setup-modal__backup-code {
+    background-color: rgb(31 41 55);
+    border-color: rgb(75 85 99);
+    color: rgb(243 244 246);
+}
+
+.two-factor-setup-modal__action-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.two-factor-setup-modal__action-button {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgb(37 99 235);
+    border: 1px solid rgb(191 219 254);
+    border-radius: 0.5rem;
+    background-color: transparent;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dark .two-factor-setup-modal__action-button {
+    color: rgb(96 165 250);
+    border-color: rgb(30 58 138);
+}
+
+.two-factor-setup-modal__action-button:hover {
+    background-color: rgb(239 246 255);
+}
+
+.dark .two-factor-setup-modal__action-button:hover {
+    background-color: rgb(30 41 59);
+}
+
+.two-factor-setup-modal__footer-buttons {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.two-factor-setup-modal__cancel-button {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgb(55 65 81);
+    border: 1px solid rgb(209 213 219);
+    border-radius: 0.5rem;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dark .two-factor-setup-modal__cancel-button {
+    color: rgb(209 213 219);
+    border-color: rgb(75 85 99);
+    background-color: transparent;
+}
+
+.two-factor-setup-modal__cancel-button:hover {
+    background-color: rgb(249 250 251);
+}
+
+.dark .two-factor-setup-modal__cancel-button:hover {
+    background-color: rgb(31 41 55);
+}
+
+.two-factor-setup-modal__confirm-button {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: rgb(59 130 246);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.two-factor-setup-modal__confirm-button:hover:not(:disabled) {
+    background-color: rgb(37 99 235);
+}
+
+.two-factor-setup-modal__confirm-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.two-factor-setup-modal__complete-button {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: rgb(34 197 94);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.two-factor-setup-modal__complete-button:hover {
+    background-color: rgb(22 163 74);
+}

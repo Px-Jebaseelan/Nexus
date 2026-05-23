@@ -1,0 +1,71 @@
+.avatar-item {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.avatar-circle {
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  background-color: var(--color-surface-3); /* Fallback */
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-initials {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.avatar-default-icon {
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+/* Sizes */
+.avatar-item--xs { width: 24px; height: 24px; }
+.avatar-item--xs .avatar-initials { font-size: 10px; }
+
+.avatar-item--sm { width: 32px; height: 32px; }
+.avatar-item--sm .avatar-initials { font-size: 11px; }
+
+.avatar-item--md { width: 40px; height: 40px; }
+.avatar-item--md .avatar-initials { font-size: 14px; }
+
+.avatar-item--lg { width: 48px; height: 48px; }
+.avatar-item--lg .avatar-initials { font-size: 16px; }
+
+/* Status Dot */
+.avatar-status-dot {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success);
+  border: 2px solid var(--color-surface);
+}
+
+/* Stack Support */
+.avatar-item--stacked:not(:first-child) {
+  margin-left: -12px;
+}
+
+.avatar-item--stacked:hover {
+  transform: translateY(-4px) scale(1.1);
+  z-index: 10;
+}

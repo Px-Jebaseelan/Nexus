@@ -1,0 +1,108 @@
+.mtasks-container {
+  margin-top: var(--space-6);
+  padding: 0 var(--space-3);
+}
+
+.mtasks-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: background-color var(--transition-micro);
+  user-select: none;
+}
+.mtasks-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.mtasks-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mtasks-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition-micro);
+}
+.mtasks-btn:hover .mtasks-title { color: #fff; }
+
+.mtasks-count {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.mtasks-icon {
+  color: var(--text-muted);
+}
+
+.mtasks-list-wrap {
+  margin-top: 8px;
+  padding-left: 8px;
+}
+
+.mtasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mtasks-empty {
+  padding: 8px 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.mtasks-item {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-micro);
+  color: var(--text-secondary);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+}
+.mtasks-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.mtasks-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.mtasks-dot--done { background-color: #22c55e; }
+.mtasks-dot--progress { background-color: #eab308; }
+.mtasks-dot--todo { background-color: #6b7280; }
+.mtasks-dot--other { background-color: #9ca3af; }
+
+.mtasks-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mtasks-name {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mtasks-status {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}

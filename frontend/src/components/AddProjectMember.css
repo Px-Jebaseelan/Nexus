@@ -1,0 +1,129 @@
+.addpm-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.addpm-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  width: 100%;
+  max-width: 448px;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-modal);
+}
+
+.addpm-header {
+  margin-bottom: var(--space-4);
+}
+
+.addpm-title {
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: 4px;
+}
+
+.addpm-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.addpm-subtitle-highlight {
+  color: #60a5fa;
+}
+
+.addpm-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.addpm-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.addpm-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.addpm-input-wrap {
+  position: relative;
+}
+
+.addpm-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.addpm-select {
+  width: 100%;
+  padding: 8px 12px 8px 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: all var(--transition-micro);
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+}
+.addpm-select:focus {
+  border-color: #3b82f6;
+}
+
+.addpm-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.addpm-btn {
+  padding: 8px 20px;
+  font-size: 14px;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-micro);
+  cursor: pointer;
+  border: none;
+}
+
+.addpm-btn--cancel {
+  background-color: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+.addpm-btn--cancel:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.addpm-btn--submit {
+  background: linear-gradient(to bottom right, #3b82f6, #2563eb);
+  color: #fff;
+}
+.addpm-btn--submit:hover {
+  opacity: 0.9;
+}
+.addpm-btn--submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
